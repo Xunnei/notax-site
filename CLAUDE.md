@@ -28,6 +28,11 @@ Os sistemas das escolas vivem em outro repositório (`xunnei/sistemas-escolas`);
 ## Segredos (Settings → Secrets → Actions)
 `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `IG_TOKEN`, `IG_USER_ID` (opcional), `GH_SEGREDOS_TOKEN` (renovar o IG_TOKEN). Nunca pedir nem receber os valores na conversa.
 
+## ⛔ ROBÔ DO INSTAGRAM DESLIGADO (02/12/2026)
+A Meta **restringiu o portfólio empresarial Xunei** (ID 115413259572587) em 02/12/2026, motivo: "conta criada ou usada com uma automação que não segue nossas regras" (Padrões de Publicidade, integridade da conta). Efeito declarado: não pode criar/veicular anúncios nem usar públicos. Causa provável: o app `notaX Postagem` (login unificado + token de usuário do sistema) ligado a esse portfólio novo e não verificado, postando dos servidores do GitHub.
+- O workflow `instagram.yml` foi **desativado** (Actions → Disable). **NÃO reativar** sem o dono decidir, depois do resultado da análise da Meta.
+- Posts 2026-12-02 em diante continuam `aprovado` mas NÃO saem. Plano B: o dono agenda à mão no Planejador do Meta Business Suite (artes em /fila).
+
 ## Estado atual e pendências do dono (atualizado em 21/11/2026)
 **Feito:** site no ar em `notax.xunei.com.br` (worker `notax`, publica sozinho pelo `publicar.yml`); segredos `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ACCOUNT_ID` salvos (token só da zona xunei.com.br); 8 cards com "Ver mais"; Estúdio fora do menu; lista pública (`site/artes/index.json`) só com posts publicados, a fila lê `site/fila/dados.json`. **Cadeado Cloudflare Access LIGADO** em `/estudio` e `/fila` (app "auto-hospedado", política `So o dono` = só o e-mail do dono, sessão 1 mês; ele entra pelo login Microsoft/Hotmail, o código por e-mail cai no lixo eletrônico). Faltava o dono confirmar que `/fila` pede login e que a página inicial abre sem login.
 
